@@ -126,7 +126,7 @@ def sample_observed(lam, var_mu, device="cpu", seed=0):
 def _noise_matrix(n, var, family, device, gen, family_params=None):
     """One n x n Hermitian noise matrix of the given family, scaled so its limiting
     spectrum has the target variance `var`. Used to test robustness to noise
-    misspecification (HiveDeconv always *assumes* GUE).
+    misspecification (FinDeconv always *assumes* GUE).
 
     Families: gue, goe, bernoulli, uniform_spec (as before), plus the major-revision
     additions, all with the same semicircle limit of variance `var` unless noted:

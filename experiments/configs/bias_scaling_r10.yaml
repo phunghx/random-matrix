@@ -6,7 +6,7 @@ description: >
   only the quantization size n. Measure W1(F_n, Phi_inf), where Phi_inf is the n->infinity
   forward limit estimated by the Monte-Carlo forward map at a large reference size n_ref, to
   characterize the magnitude, the decay rate in n, and the eigenvalue location (bulk vs edge)
-  of the finite-n bias |Phi_inf - F_n| that HiveDeconv's first step subtracts (Eq. bias).
+  of the finite-n bias |Phi_inf - F_n| (Eq. bias).
   The analytic free-convolution map (free_forward) is reported once as an independent
   cross-check of the high-n MC reference.
 

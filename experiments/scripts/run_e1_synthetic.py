@@ -100,7 +100,7 @@ def main():
 
     # GO/NO-GO summary
     wins = sum(1 for r in rows if r["w1_ratio_hive_free"] < 1.0)
-    print(f"\nGO/NO-GO: HiveDeconv W1 < free in {wins}/{len(rows)} cells.")
+    print(f"\nGO/NO-GO: FinDeconv W1 < free in {wins}/{len(rows)} cells.")
     print(f"results: {outdir}")
     print(f"figure data: {data_dir}/e1_*.dat")
 

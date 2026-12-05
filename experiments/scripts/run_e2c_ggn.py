@@ -4,7 +4,7 @@
 Signal: full-batch feature second-moment G = (1/N) Phi^T Phi (n=hidden) of a trained MNIST
 MLP. Observation: minibatch estimate Ghat = (1/B) Phi_B^T Phi_B. The noise Ghat - G is
 Wishart-type -- NOT additive GUE and NOT unitarily invariant -- so this is a real-world
-stress test of the additive-GUE HiveDeconv (continues E3's misspecification study).
+stress test of the additive-GUE FinDeconv (continues E3's misspecification study).
 
 The assumed noise variance var_mu is estimated from the minibatch ALONE (no access to G):
 for real-symmetric additive noise of semicircle variance v, off-diagonal entries have
@@ -124,7 +124,7 @@ def main():
     (data_dir / "e2c_ggn.dat").write_text("\n".join(lines) + "\n")
 
     wins = sum(1 for r in rows if r["hive_w1"] < r["free_w1"])
-    print(f"\nE2c: HiveDeconv W1 < free in {wins}/{len(rows)} runs (genuine minibatch noise).")
+    print(f"\nE2c: FinDeconv W1 < free in {wins}/{len(rows)} runs (genuine minibatch noise).")
     print(f"results: {outdir}")
 
 

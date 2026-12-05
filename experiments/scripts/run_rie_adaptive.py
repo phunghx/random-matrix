@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Reviewer B-a: is the leading-order (fixed-eta, factor-2) additive RIE under-powered for
-SPECTRUM recovery, or does a better-conditioned RIE close the gap to HiveDeconv?
+SPECTRUM recovery, or does a better-conditioned RIE close the gap to FinDeconv?
 
 We add the adaptive-eta (self-consistent, local-spacing) RIE and compare it head-to-head with the
-factor-2 RIE, free deconvolution, and HiveDeconv on the SAME observations (same seeds) as the main
-SOTA comparison (Arena A). HiveDeconv W1 is read from the latest sota_compare run (identical
+factor-2 RIE, free deconvolution, and FinDeconv on the SAME observations (same seeds) as the main
+SOTA comparison (Arena A). FinDeconv W1 is read from the latest sota_compare run (identical
 observations); free and factor-2 rie are recomputed here and MUST reproduce the stored sota values
 (a reproducibility check). Spectrum-only, CPU, fast.
 
@@ -88,8 +88,8 @@ def main():
                "hive_best": hive_best, "n_cells": len(rows), "max_drift": max_drift,
                "sota_source": sota_path}
     print(f"\nadaptive RIE beats factor-2 RIE in {adapt_beats_rie}/{len(rows)} cells")
-    print(f"adaptive RIE beats HiveDeconv  in {adapt_beats_hive}/{len(rows)} cells")
-    print(f"HiveDeconv still best          in {hive_best}/{len(rows)} cells")
+    print(f"adaptive RIE beats FinDeconv  in {adapt_beats_hive}/{len(rows)} cells")
+    print(f"FinDeconv still best          in {hive_best}/{len(rows)} cells")
     print(f"max reproducibility drift vs stored sota (rie/free): {max_drift:.2e}")
 
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")

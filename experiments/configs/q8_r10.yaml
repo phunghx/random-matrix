@@ -2,7 +2,7 @@
 # every other setting is unchanged.
 name: q8_sigma_r10
 description: >
-  Q8 — HiveDeconv sensitivity to noise-variance mis-estimation, crossed with n_iters.
+  Q8 — FinDeconv sensitivity to noise-variance mis-estimation, crossed with n_iters.
   Observation generated at true_var; deconvolution assumes ratio*true_var. Tests whether
   under-estimating sigma^2 stays the safe side across step counts (interaction check).
 

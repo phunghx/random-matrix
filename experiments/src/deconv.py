@@ -1,4 +1,4 @@
-"""HiveDeconv: finite-n additive spectral deconvolution.
+"""FinDeconv: finite-n additive spectral deconvolution.
 
 Warm-start at the free-deconvolution (subordination-at-atoms) estimate, then apply a few
 *damped* fixed-point (Richardson) steps on the exact finite-n forward map F_n

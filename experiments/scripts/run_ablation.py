@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ablation — HiveDeconv estimator-hyperparameter sensitivity (n_iters, alpha, n_samples).
+"""Ablation — FinDeconv estimator-hyperparameter sensitivity (n_iters, alpha, n_samples).
 
 Confirms the bias-correction regime: few damped steps win; iterating to convergence
 overfits the single noisy observation. Signal = low-rank (structured), var_mu = 0.5.

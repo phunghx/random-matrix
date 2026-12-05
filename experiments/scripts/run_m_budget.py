@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """MC-budget check (Pattern Recognition major revision, R#2: "MC budget statement").
 
-HiveDeconv's finite-n forward map is a Monte-Carlo average over m noise realizations.
+FinDeconv's finite-n forward map is a Monte-Carlo average over m noise realizations.
 This measures hive W1 against m (at the n-scales used by the 10-seed re-runs) to
 establish the flat region that justifies the m budget used in each table. Same
 seeding contract as E1 (signal rng 1000*seed+7, observation 5000+seed, hive

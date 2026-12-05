@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""E3 — robustness of HiveDeconv to noise-model misspecification.
+"""E3 — robustness of FinDeconv to noise-model misspecification.
 
-HiveDeconv ALWAYS assumes GUE noise with an assumed variance. We vary (A) the assumed
+FinDeconv ALWAYS assumes GUE noise with an assumed variance. We vary (A) the assumed
 variance away from the truth, and (B) the true noise family (GOE / Bernoulli-Wigner /
-non-semicircle unitarily-invariant), and check whether HiveDeconv still beats free
+non-semicircle unitarily-invariant), and check whether FinDeconv still beats free
 deconvolution. Integrity gate before finalizing the headline claim.
 
 Usage: python experiments/scripts/run_e3_robustness.py --config experiments/configs/e3.yaml

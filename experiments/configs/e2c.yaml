@@ -1,7 +1,7 @@
 name: e2c_ggn
 description: >
   Feature-Gram (GGN/Fisher) spectrum recovery under genuine minibatch (Wishart-type) noise
-  from a trained MNIST MLP. HiveDeconv assumes additive GUE with a batch-only var estimate;
+  from a trained MNIST MLP. FinDeconv assumes additive GUE with a batch-only var estimate;
   this stress-tests the method under real, non-invariant, signal-dependent noise.
 
 hidden: 256

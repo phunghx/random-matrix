@@ -94,9 +94,9 @@ The ledger names the commit of the development repository that produced each run
 of the revision it is recorded in the run's `env.txt`; for the earlier ten-seed runs,
 whose `env.txt` has no commit field, it was taken from run logs that are not included here, so
 `make_passport.py` run in this repository shows `-` for them. That history is not published; this
-repository is a single snapshot of its final state. The experiment code in it is the code of the
-last runs (commit `fa054a1` in the ledger), apart from two default dataset paths and some
-comments. Earlier runs, listed under commits `e8fef0f` and `e1b1093`, used an earlier version of
+repository starts from a snapshot of its final state. The experiment code in it is the code of the
+last runs (commit `fa054a1` in the ledger), apart from two default dataset paths,
+comments, descriptions and printed messages (the method's published name replaces its working name). Earlier runs, listed under commits `e8fef0f` and `e1b1093`, used an earlier version of
 the same code. In the `phi_attr_*` results,
 the absolute path of the reference run on the machine that ran it was replaced by its path in
 this repository; no number was changed.

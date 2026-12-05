@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Q8 — HiveDeconv sensitivity to noise-variance mis-estimation, crossed with n_iters.
+"""Q8 — FinDeconv sensitivity to noise-variance mis-estimation, crossed with n_iters.
 
 The observation nu is generated at the TRUE variance; the deconvolution is given an
 ASSUMED variance = ratio * true. Sweeps (ratio x n_iters) to test whether

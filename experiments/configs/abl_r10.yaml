@@ -2,7 +2,7 @@
 # every other setting is unchanged.
 name: ablation_r10
 description: >
-  Estimator-hyperparameter sensitivity for HiveDeconv: number of damped fixed-point steps
+  Estimator-hyperparameter sensitivity for FinDeconv: number of damped fixed-point steps
   (n_iters), step size (alpha), and Monte-Carlo sample count (n_samples). Confirms the
   bias-correction regime (few damped steps) and that iterating to convergence overfits.
 

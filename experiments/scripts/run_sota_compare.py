@@ -5,11 +5,11 @@ Two arenas, run head-to-head on the SAME sampled observations, so the comparison
 
   A. SPECTRUM recovery (Wasserstein-1 to the true spectrum). Methods: naive (observed),
      Ledoit-Wolf variance-matched shrinkage, RIE eigenvalues (factor-2), moment/cumulant
-     free deconvolution (Rao-Edelman), subordination free deconvolution, HiveDeconv.
+     free deconvolution (Rao-Edelman), subordination free deconvolution, FinDeconv.
 
   B. MATRIX reconstruction (Frobenius ||Xi - S||_F). RIE is the optimal estimator HERE, not
      for the spectrum -- we show it wins this arena (close to the oracle) while losing arena A,
-     and HiveDeconv wins A while losing B. Distinct estimands, complementary methods.
+     and FinDeconv wins A while losing B. Distinct estimands, complementary methods.
 
 Usage: python3 experiments/scripts/run_sota_compare.py --config experiments/configs/e1.yaml
 

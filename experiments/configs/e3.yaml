@@ -1,6 +1,6 @@
 name: e3_robustness
 description: >
-  Robustness of HiveDeconv to noise-model misspecification. HiveDeconv always ASSUMES
+  Robustness of FinDeconv to noise-model misspecification. FinDeconv always ASSUMES
   GUE noise with an assumed variance; the true noise may differ in variance or family.
   Tests whether the finite-n advantage over free deconvolution survives.
 

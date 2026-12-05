@@ -6,7 +6,7 @@ description: >
   (MNIST kernel/weight Gram); observation C = stochastic-rounding quantization of S to
   `bits` bits. The round-off N = C - S is additive by construction, symmetric, zero-mean,
   with the KNOWN noise floor var_mu = n*Delta^2/6. Recover spec(S) from spec(C) with
-  HiveDeconv / free deconv / naive, sweeping bit-width from aggressive (3) to near-clean (8).
+  FinDeconv / free deconv / naive, sweeping bit-width from aggressive (3) to near-clean (8).
 
 datasets: [mnist]
 kernels: [linear, rbf]

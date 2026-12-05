@@ -1,4 +1,4 @@
-"""Free additive deconvolution baseline (the n->infinity limit of HiveDeconv).
+"""Free additive deconvolution baseline (the n->infinity limit of FinDeconv).
 
 Standard subordination-at-atoms estimator. Under free additive convolution R-transforms
 add, R_S = R_C - R_N; for semicircle noise of variance var_mu, R_N(w) = var_mu * w, and the

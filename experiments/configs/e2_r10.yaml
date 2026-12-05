@@ -4,7 +4,7 @@ name: e2_ml_r10
 description: >
   Real ML matrices, additive signal+GUE-noise model. Signal spectra come from MNIST
   kernel Gram matrices (linear/RBF) and a trained MLP's first-layer weight Gram, each
-  variance-normalized so var_mu = 1/SNR. Sweep SNR; compare HiveDeconv vs free deconv vs
+  variance-normalized so var_mu = 1/SNR. Sweep SNR; compare FinDeconv vs free deconv vs
   naive. Doubles as the SNR-sweep ablation.
 
 kernels: [linear, rbf]

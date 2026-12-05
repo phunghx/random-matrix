@@ -4,8 +4,8 @@ name: moment_nodes_r10
 description: >
   Moment/cumulant free-deconvolution baseline (Rao-Edelman) n_nodes sweep on the same
   E1 observations. Shows the moment method's ceiling: more quadrature nodes do not let it
-  catch HiveDeconv, because high-order empirical moments are ill-conditioned. Compared
-  against free deconvolution and HiveDeconv (n_iters=8). [reviewer R2.8]
+  catch FinDeconv, because high-order empirical moments are ill-conditioned. Compared
+  against free deconvolution and FinDeconv (n_iters=8). [reviewer R2.8]
 
 var_mu: 0.5
 ns: [16, 64, 256, 512]

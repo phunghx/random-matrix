@@ -1,4 +1,4 @@
-# HiveDeconv — pinned to the environment probed on 2026-06-13.
+# FinDeconv — pinned to the environment probed on 2026-06-13.
 # Install: pip install -r requirements.txt
 torch==2.4.1
 numpy==1.24.4

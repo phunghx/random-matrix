@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""B-b ablation -- sigma^2 (var_mu) x n_iters interaction for HiveDeconv.
+"""B-b ablation -- sigma^2 (var_mu) x n_iters interaction for FinDeconv.
 
 Measures the early-stopping U-curve at several noise levels to test whether the elbow is
 noise-dependent and whether the n_iters=8 default stays near-optimal as sigma^2 grows.
@@ -31,7 +31,7 @@ from src.runenv import env_text                              # noqa: E402
 
 
 def mean_w1(signal, n, var_mu, seeds, n_iters, alpha, n_samples, device):
-    """Mean +/- std W1 of HiveDeconv vs the planted spectrum (same seeding as run_ablation.py)."""
+    """Mean +/- std W1 of FinDeconv vs the planted spectrum (same seeding as run_ablation.py)."""
     errs = []
     for seed in seeds:
         rng = np.random.RandomState(1000 * seed + 7)

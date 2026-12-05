@@ -6,7 +6,7 @@ arises from a real, ubiquitous operation: quantizing a matrix to b bits. Signal 
 variance-normalized ML Gram matrix; observation C = stochastic_quantize(S, bits). The round-off
 N = C - S is additive by construction, symmetric, zero-mean, with a KNOWN noise floor
 var_mu = n * Delta^2/6 (the "known quantization noise floor" additive setting). We recover
-spec(S) from spec(C) with HiveDeconv (assuming that known floor), free deconv, and naive,
+spec(S) from spec(C) with FinDeconv (assuming that known floor), free deconv, and naive,
 sweeping bit-width to trace where the finite-n correction pays.
 
 Usage: python3 experiments/scripts/run_e2d_quant.py --config experiments/configs/e2d.yaml
@@ -131,7 +131,7 @@ def main():
         (data_dir / fname).write_text("\n".join(lines) + "\n")
 
     wins = sum(1 for r in rows if r["w1_ratio_hive_free"] < 1.0)
-    print(f"\nE2d (M3, organic quantization noise): HiveDeconv W1 < free in {wins}/{len(rows)} cells.")
+    print(f"\nE2d (M3, organic quantization noise): FinDeconv W1 < free in {wins}/{len(rows)} cells.")
     print(f"results: {outdir}")
 
 

@@ -2,7 +2,7 @@ name: e1_variance
 description: >
   E1 noise-variance sweep (reviewer M4): the synthetic main experiment used a single noise
   variance (sigma^2 = 0.5). Here we sweep sigma^2 across {0.25, 0.5, 1.0, 2.0} on the
-  structured and featureless signals at two sizes, reporting the HiveDeconv/free W1 ratio, to
+  structured and featureless signals at two sizes, reporting the FinDeconv/free W1 ratio, to
   show the finite-n gain is not an artifact of one variance.
 
 signals: [uniform, twobump, lowrank, mp]

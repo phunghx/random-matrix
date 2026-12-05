@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""E1 noise-variance sweep (reviewer M4): HiveDeconv/free W1 ratio across noise variances,
+"""E1 noise-variance sweep (reviewer M4): FinDeconv/free W1 ratio across noise variances,
 to show the finite-n gain is not specific to sigma^2 = 0.5.
 
 Usage: python experiments/scripts/run_e1_variance.py --config experiments/configs/e1_var.yaml
@@ -79,7 +79,7 @@ def main():
     (data_dir / "e1_variance.dat").write_text("\n".join(lines) + "\n")
 
     wins = sum(1 for r in rows if r["w1_ratio_hive_free"] < 1.0)
-    print(f"\nE1-variance: HiveDeconv W1 < free in {wins}/{len(rows)} cells.")
+    print(f"\nE1-variance: FinDeconv W1 < free in {wins}/{len(rows)} cells.")
     print(f"results: {outdir}\nDONE")
 
 

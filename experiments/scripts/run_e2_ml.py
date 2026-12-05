@@ -3,7 +3,7 @@
 
 Signal spectra: MNIST kernel Gram (linear/RBF) and trained-MLP weight Gram, each
 variance-normalized (so var_mu = 1/SNR). GUE additive noise => spectrum-only suffices.
-Compare HiveDeconv vs free deconv vs naive across SNR. Also serves as the SNR ablation.
+Compare FinDeconv vs free deconv vs naive across SNR. Also serves as the SNR ablation.
 
 Usage: python experiments/scripts/run_e2_ml.py --config experiments/configs/e2.yaml
 """
@@ -112,7 +112,7 @@ def main():
         (data_dir / fname).write_text("\n".join(lines) + "\n")
 
     wins = sum(1 for r in rows if r["w1_ratio_hive_free"] < 1.0)
-    print(f"\nE2: HiveDeconv W1 < free in {wins}/{len(rows)} cells.")
+    print(f"\nE2: FinDeconv W1 < free in {wins}/{len(rows)} cells.")
     print(f"results: {outdir}")
 
 

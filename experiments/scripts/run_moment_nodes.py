@@ -3,7 +3,7 @@
 
 On the same E1 observations, sweep the moment/cumulant free-deconvolution baseline over
 n_nodes in {6, 12, 20} and compare its spectrum-W1 against free deconvolution and
-HiveDeconv (n_iters=8). Purpose: show the moment method has a ceiling -- more quadrature
+FinDeconv (n_iters=8). Purpose: show the moment method has a ceiling -- more quadrature
 nodes do not close the gap, because high-order empirical moments are ill-conditioned.
 
 Usage: python experiments/scripts/run_moment_nodes.py --config experiments/configs/moment_nodes.yaml
