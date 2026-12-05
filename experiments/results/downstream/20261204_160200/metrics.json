@@ -1,0 +1,4049 @@
+{
+  "config": {
+    "name": "downstream",
+    "device": "cpu",
+    "mnist": true,
+    "mnist_cfg": {
+      "n_tr": 1024,
+      "n_te": 500,
+      "bits": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    "wdbc": true,
+    "wdbc_cfg": {
+      "bits": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "frac_train": 0.7
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "hive": {
+      "n_iters": 8,
+      "alpha": 0.7,
+      "n_samples": 128
+    }
+  },
+  "rows": [
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.07
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.146
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.038
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.04
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.854
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.188
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.812
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.812
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.812
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.854
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.812
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.812
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.814
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.814
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.854
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.818
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.846
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.854
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.862
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.864
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.864
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.864
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.854
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.098
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.17
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.174
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.082
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.81
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.216
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.118
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.094
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.108
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.81
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.322
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.77
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.768
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.768
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.81
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.772
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.776
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.776
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.776
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.81
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.804
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.806
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.802
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.802
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.81
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.062
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.174
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.044
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.07
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.83
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.362
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.83
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.83
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.792
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.818
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.83
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.836
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.836
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.838
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.838
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.83
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.016
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.16
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.212
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.258
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.118
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.796
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.79
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.788
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.826
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.83
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.832
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.832
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.19
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.194
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.052
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.232
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.844
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.232
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.78
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.784
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.784
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.844
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.788
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.794
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.794
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.794
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.844
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.792
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.794
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.818
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.818
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.844
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.85
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.848
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.848
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.844
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.156
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.242
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.408
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.348
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.154
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.802
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.802
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.808
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.808
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.808
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.808
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.814
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.812
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.846
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.846
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.168
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.162
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.142
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.148
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.242
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.784
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.79
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.79
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.8
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.794
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.796
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.796
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.796
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.796
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.796
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.826
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.842
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.172
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.262
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.116
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.076
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.168
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.696
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.77
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.77
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.768
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.764
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.766
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.766
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.76
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.762
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.764
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.764
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.798
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.824
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.136
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.068
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.042
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.056
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.862
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.25
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.818
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.818
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.862
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.82
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.826
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.83
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.828
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.862
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.828
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.828
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.854
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.854
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.862
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.848
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.858
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.86
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.86
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.862
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.104
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.038
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.16
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.372
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.278
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.778
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.782
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.782
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.784
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.788
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.788
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.788
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.782
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.812
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.814
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.814
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.822
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.818
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.816
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.816
+    },
+    {
+      "demo": "mnist_krr",
+      "n": 1024,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.822
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 0,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 0,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.8771929824561403
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.8245614035087719
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.9883040935672515
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.9883040935672515
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 1,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 1,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 1,
+      "acc": 0.8187134502923976
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 1,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.9122807017543859
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.9005847953216374
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 2,
+      "acc": 0.9122807017543859
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 2,
+      "acc": 0.9181286549707602
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 2,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 2,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.7660818713450293
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 3,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.8947368421052632
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.8947368421052632
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 4,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 4,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 4,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 4,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.8830409356725146
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.9298245614035088
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 5,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 5,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 5,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 5,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 5,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.9239766081871345
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.6608187134502924
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 6,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 6,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 6,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 6,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 6,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.8362573099415205
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.8538011695906432
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 7,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 7,
+      "acc": 0.9824561403508771
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 7,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 7,
+      "acc": 0.8888888888888888
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 7,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.935672514619883
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.9766081871345029
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.9707602339181286
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.8596491228070176
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.8713450292397661
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.9415204678362573
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 8,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 8,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 8,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.7543859649122807
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.7309941520467836
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 3,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 4,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.9590643274853801
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.5906432748538012
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 5,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 6,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.9473684210526315
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "naive",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "free",
+      "seed": 9,
+      "acc": 0.9649122807017544
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "phi8",
+      "seed": 9,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "hive8",
+      "seed": 9,
+      "acc": 0.9532163742690059
+    },
+    {
+      "demo": "wdbc_lda",
+      "n": 398,
+      "bits": 8,
+      "method": "oracle",
+      "seed": 9,
+      "acc": 0.9473684210526315
+    }
+  ],
+  "wall_time_s": 11589.488025665283
+}

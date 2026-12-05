@@ -1,0 +1,20 @@
+# Major revision (Dec 2026): e1_var.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: e1_variance_r10
+description: >
+  E1 noise-variance sweep (reviewer M4): the synthetic main experiment used a single noise
+  variance (sigma^2 = 0.5). Here we sweep sigma^2 across {0.25, 0.5, 1.0, 2.0} on the
+  structured and featureless signals at two sizes, reporting the HiveDeconv/free W1 ratio, to
+  show the finite-n gain is not an artifact of one variance.
+
+signals: [uniform, twobump, lowrank, mp]
+ns: [128, 512]
+var_mus: [0.25, 0.5, 1.0, 2.0]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 256
+
+device: cpu

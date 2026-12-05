@@ -1,0 +1,21 @@
+name: m2_theory
+var_mu: 0.5
+device: cuda:0
+
+# --- Theorem A: doubly-stochastic Jacobian + local linear convergence rate ---
+jac_signals: [twobump, lowrank, mp]
+jac_ns: [64, 128, 256]
+m_jac: 512                 # MC draws for the realized forward map / Jacobian
+alpha: 0.7
+perturb_eps: 0.05          # size of the perturbation off the fixed point
+conv_steps: 30
+realize_seeds: [11, 22, 33]   # realized-noise seeds; fixed point is exact per seed
+
+# --- Theorem B: per-eigenvalue and estimator variance scaling (~ var/n) ---
+var_signal: lowrank
+var_ns: [64, 128, 256, 512]
+n_noise_draws: 400         # draws for E-value (order-statistic) variance
+n_est_draws: 100           # draws for estimator variance (hive_deconv)
+hive_n_iters: 8
+hive_m: 256
+var_base_seed: 5000

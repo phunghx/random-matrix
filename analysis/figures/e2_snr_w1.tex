@@ -1,0 +1,32 @@
+% E2: W1 error vs signal-to-noise ratio on real MNIST-derived spectra (n=256 slice).
+% Data: analysis/data/e2_{kernel_linear,kernel_rbf,weight_gram}.dat
+%   (cols: snr var_mu hive_w1 hive_w1_std free_w1 free_w1_std naive_w1 ratio)
+% Solid = FinDeconv (with seed error bars), dashed = free deconvolution. Lower SNR (left)
+% is where the finite-n correction helps most. Colorblind-safe palette.
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.9\linewidth, height=5.6cm,
+    xlabel={signal-to-noise ratio (SNR)}, ylabel={$\mathcal{W}_1$ to true spectrum},
+    xmode=log, log basis x=2, xtick={0.5,1,2,4}, xticklabels={0.5,1,2,4},
+    ymin=0,
+    legend pos=north east, legend cell align=left,
+    grid=both, grid style={gray!20},
+]
+% kernel (linear)
+\addplot[mark=*, color={rgb,255:red,0;green,158;blue,115}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=snr, y=hive_w1, y error=hive_w1_std] {../analysis/data/e2_kernel_linear.dat};
+\addlegendentry{FinDeconv (linear kernel)}
+\addplot[densely dashed, mark=o, color={rgb,255:red,0;green,158;blue,115}]
+    table[x=snr, y=free_w1] {../analysis/data/e2_kernel_linear.dat};
+\addlegendentry{free (linear kernel)}
+% weight Gram
+\addplot[mark=triangle*, color={rgb,255:red,0;green,114;blue,178}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=snr, y=hive_w1, y error=hive_w1_std] {../analysis/data/e2_weight_gram.dat};
+\addlegendentry{FinDeconv (weight Gram)}
+\addplot[densely dashed, mark=triangle, color={rgb,255:red,0;green,114;blue,178}]
+    table[x=snr, y=free_w1] {../analysis/data/e2_weight_gram.dat};
+\addlegendentry{free (weight Gram)}
+\end{axis}
+\end{tikzpicture}

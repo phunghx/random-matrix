@@ -1,0 +1,18 @@
+name: robust_ext
+# Major-revision robustness extension (R#1): new noise families (t3 heavy-tail,
+# outlier contamination, sparse) + gue reference. All methods assume GUE of the
+# true variance; the observation is drawn once per seed and shared across methods.
+device: cpu
+signals: [twobump, lowrank]
+ns: [128, 256, 512]
+true_var: 0.5
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 128
+families:
+  gue: {}
+  t3: {}
+  outlier: {frac: 0.02, amp: 5.0}
+  sparse: {keep: 0.1}

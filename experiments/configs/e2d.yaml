@@ -1,0 +1,22 @@
+name: e2d_quant
+description: >
+  M3 -- organic additive noise. Signal S = real variance-normalized ML Gram matrix
+  (MNIST kernel/weight Gram); observation C = stochastic-rounding quantization of S to
+  `bits` bits. The round-off N = C - S is additive by construction, symmetric, zero-mean,
+  with the KNOWN noise floor var_mu = n*Delta^2/6. Recover spec(S) from spec(C) with
+  HiveDeconv / free deconv / naive, sweeping bit-width from aggressive (3) to near-clean (8).
+
+datasets: [mnist]
+kernels: [linear, rbf]
+kernel_ns: [128, 256]
+weight_hidden: 256
+weight_epochs: 2
+bits: [3, 4, 5, 6, 8]
+seeds: [0, 1, 2, 3, 4]
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+
+device: cuda:0

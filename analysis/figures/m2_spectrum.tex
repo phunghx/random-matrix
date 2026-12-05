@@ -1,0 +1,59 @@
+% M2 theory verification (two panels, one tikzpicture).
+% (a) Convergence (Theorem 1 / Remark 1): predicted local rate max_i|1-alpha mu_i| vs observed
+%     error-decay rate, one point per (signal,n); the trace-mode point sits at (1-alpha,1-alpha)
+%     =(0.3,0.3). Non-trace points cluster at ~1.0 (above/at the y=1 line) => the iteration is
+%     NOT a global contraction; only the trace mode contracts. y=x and y=1 references shown.
+% (b) Variance (Proposition 3): n*Var/sigma^2 vs n (log x). Per-eigenvalue max/bulk/edge stay
+%     below the dashed bound y=1 (Var(nu_k)<=sigma^2/n) and decay in the bulk; the estimator max
+%     is O(1).
+% Data: analysis/data/m2_convergence.dat (cols: signal n perron rowdev coldev gap predicted
+%   observed), analysis/data/m2_variance.dat (cols: n nvar_eig_max nvar_eig_bulk nvar_eig_edge
+%   nvar_est_max nvar_est_bulk). Traceable: passport/m2_theory.md. Colorblind-safe palette.
+\begin{tikzpicture}
+\begin{groupplot}[
+    group style={group size=2 by 1, horizontal sep=1.7cm},
+    width=0.46\linewidth, height=5.2cm,
+    grid=both, grid style={gray!20},
+]
+% ---- Panel (a): convergence rates ----
+\nextgroupplot[
+    xlabel={predicted rate $\max_i|1-\alpha\mu_i|$},
+    ylabel={observed error-decay rate},
+    title={(a) convergence},
+    xmin=0.2, xmax=1.1, ymin=0.2, ymax=1.1,
+    legend pos=north west, legend cell align=left, legend style={font=\footnotesize},
+]
+\addplot[densely dashed, gray, thick, forget plot] coordinates {(0.2,0.2) (1.1,1.1)};
+\addplot[densely dotted, black, thick, forget plot] coordinates {(0.2,1.0) (1.1,1.0)};
+\node[anchor=east, font=\scriptsize, gray] at (axis cs:1.1,0.27) {$y=x$};
+\node[anchor=south east, font=\scriptsize] at (axis cs:1.1,1.0) {radius $=1$};
+\addplot[only marks, mark=o, color={rgb,255:red,0;green,114;blue,178}, thick]
+    table[x=predicted, y=observed] {../analysis/data/m2_convergence.dat};
+\addlegendentry{non-trace modes}
+\addplot[only marks, mark=square*, color={rgb,255:red,213;green,94;blue,0}, thick]
+    coordinates {(0.3,0.3)};
+\addlegendentry{trace mode ($1-\alpha$)}
+% ---- Panel (b): variance scaling ----
+\nextgroupplot[
+    xlabel={matrix size $n$}, ylabel={$n\,\mathrm{Var}/\sigma^2$},
+    title={(b) variance},
+    xmode=log, log basis x=2, xtick={64,128,256,512},
+    xmin=56, xmax=580, ymin=0, ymax=6,
+    legend pos=north west, legend cell align=left, legend style={font=\footnotesize},
+]
+\addplot[densely dashed, black, thick, forget plot] coordinates {(56,1.0) (580,1.0)};
+\node[anchor=south west, font=\scriptsize] at (axis cs:56,1.0) {bound $\sigma^2/n$};
+\addplot[mark=*, color={rgb,255:red,0;green,158;blue,115}, thick]
+    table[x=n, y=nvar_eig_max] {../analysis/data/m2_variance.dat};
+\addlegendentry{eig.\ max}
+\addplot[mark=triangle*, color={rgb,255:red,0;green,114;blue,178}, thick]
+    table[x=n, y=nvar_eig_bulk] {../analysis/data/m2_variance.dat};
+\addlegendentry{eig.\ bulk}
+\addplot[mark=diamond*, color={rgb,255:red,204;green,121;blue,167}, thick]
+    table[x=n, y=nvar_eig_edge] {../analysis/data/m2_variance.dat};
+\addlegendentry{eig.\ edge}
+\addplot[mark=square, color={rgb,255:red,213;green,94;blue,0}, thick]
+    table[x=n, y=nvar_est_max] {../analysis/data/m2_variance.dat};
+\addlegendentry{estimator max}
+\end{groupplot}
+\end{tikzpicture}

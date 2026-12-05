@@ -1,0 +1,19 @@
+name: phi_inf_conv10
+# 10-seed n->infinity-map control WITH the converged variant (major revision, R#4).
+# Same seeding contract as run_phi_inf.py (signal rng 1000*seed+13, observation
+# 7000+seed, hive seed 9000+seed). converged: true also drives the Phi_inf
+# iteration to its residual tolerance: the exact measure-level n->infinity
+# deconvolution, to test whether iterating to convergence overfits the single noisy
+# observation relative to the 8-step like-for-like control (early-stopping table).
+device: cpu
+signals: [twobump, lowrank]
+ns: [256, 512]
+var: 0.5
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+n_iters: 8
+alpha: 0.7
+n_samples: 128
+converged: true
+max_iters: 150
+conv_tol: 1.0e-8
+dat_name: phi_inf_control.dat

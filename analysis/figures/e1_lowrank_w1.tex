@@ -1,0 +1,26 @@
+% E1: recovery error vs matrix size n for a low-rank (structured) signal.
+% Data: analysis/data/e1_lowrank.dat
+% (cols: n hive_w1 hive_w1_std free_w1 free_w1_std naive_w1 hive_tk hive_tk_std free_tk free_tk_std)
+% Colorblind-safe palette; error bars are std over 5 seeds.
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.9\linewidth, height=5.2cm,
+    xlabel={matrix size $n$}, ylabel={$\mathcal{W}_1$ to true spectrum},
+    xmode=log, log basis x=2, xtick={16,32,64,128,256,512},
+    ymin=0,
+    legend pos=north east, legend cell align=left,
+    grid=both, grid style={gray!20},
+]
+\addplot[mark=square*, color={rgb,255:red,213;green,94;blue,0}, thick]
+    table[x=n, y=naive_w1] {../analysis/data/e1_lowrank.dat};
+\addlegendentry{naive (observed)}
+\addplot[mark=triangle*, color={rgb,255:red,0;green,114;blue,178}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=free_w1, y error=free_w1_std] {../analysis/data/e1_lowrank.dat};
+\addlegendentry{free deconvolution}
+\addplot[mark=*, color={rgb,255:red,0;green,158;blue,115}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=hive_w1, y error=hive_w1_std] {../analysis/data/e1_lowrank.dat};
+\addlegendentry{FinDeconv}
+\end{axis}
+\end{tikzpicture}

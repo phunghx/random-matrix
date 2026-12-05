@@ -1,0 +1,10 @@
+# HiveDeconv — pinned to the environment probed on 2026-06-13.
+# Install: pip install -r requirements.txt
+torch==2.4.1
+numpy==1.24.4
+scipy==1.10.1
+pyyaml==6.0.3
+pytest==7.4.4
+# Wasserstein-1 in 1D is computed in closed form (sorted-quantile), so POT is not required.
+torchvision==0.19.1
+pillow==12.3.0

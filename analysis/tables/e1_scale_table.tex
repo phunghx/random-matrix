@@ -1,0 +1,18 @@
+\begin{tabular}{llcccc}
+\toprule
+signal & $n$ & FinDeconv & free & naive & ratio \\
+\midrule
+uniform & 1024 & \textbf{0.016}{\scriptsize$\pm$0.001} & 0.020{\scriptsize$\pm$0.002} & 0.165{\scriptsize$\pm$0.003} & \textbf{0.820} \\
+ & 2048 & \textbf{0.010}{\scriptsize$\pm$0.001} & 0.016{\scriptsize$\pm$0.001} & 0.164{\scriptsize$\pm$0.003} & \textbf{0.637} \\
+\addlinespace
+two-bump & 1024 & \textbf{0.016}{\scriptsize$\pm$0.001} & 0.073{\scriptsize$\pm$0.003} & 0.251{\scriptsize$\pm$0.004} & \textbf{0.213} \\
+ & 2048 & \textbf{0.011}{\scriptsize$\pm$0.001} & 0.072{\scriptsize$\pm$0.002} & 0.251{\scriptsize$\pm$0.003} & \textbf{0.151} \\
+\addlinespace
+low-rank & 1024 & \textbf{0.030}{\scriptsize$\pm$0.002} & 0.160{\scriptsize$\pm$0.003} & 0.427{\scriptsize$\pm$0.004} & \textbf{0.188} \\
+ & 2048 & \textbf{0.029}{\scriptsize$\pm$0.001} & 0.159{\scriptsize$\pm$0.002} & 0.427{\scriptsize$\pm$0.002} & \textbf{0.182} \\
+\addlinespace
+Marchenko--Pastur & 1024 & \textbf{0.014}{\scriptsize$\pm$0.001} & 0.058{\scriptsize$\pm$0.001} & 0.269{\scriptsize$\pm$0.001} & \textbf{0.241} \\
+ & 2048 & \textbf{0.010}{\scriptsize$\pm$0.001} & 0.057{\scriptsize$\pm$0.000} & 0.269{\scriptsize$\pm$0.000} & \textbf{0.181} \\
+\addlinespace
+\bottomrule
+\end{tabular}

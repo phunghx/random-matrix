@@ -1,0 +1,22 @@
+# Major revision (Dec 2026): abl.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: ablation_r10
+description: >
+  Estimator-hyperparameter sensitivity for HiveDeconv: number of damped fixed-point steps
+  (n_iters), step size (alpha), and Monte-Carlo sample count (n_samples). Confirms the
+  bias-correction regime (few damped steps) and that iterating to convergence overfits.
+
+signal: lowrank
+n: 256
+var_mu: 0.5
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+n_iters_grid: [0, 1, 2, 3, 5, 8, 15, 30]
+alpha_grid: [0.3, 0.5, 0.7, 1.0]
+n_samples_grid: [64, 128, 256, 512, 1024]
+eta_grid: [null, 0.001, 0.005, 0.02, 0.05, 0.1]   # free-deconv regularizer sweep [m1]
+
+# fixed values when sweeping one axis
+fixed: {n_iters: 8, alpha: 0.7, n_samples: 512}
+
+device: cpu

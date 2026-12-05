@@ -1,0 +1,363 @@
+{
+  "config": {
+    "name": "e1_variance_r10",
+    "description": "E1 noise-variance sweep (reviewer M4): the synthetic main experiment used a single noise variance (sigma^2 = 0.5). Here we sweep sigma^2 across {0.25, 0.5, 1.0, 2.0} on the structured and featureless signals at two sizes, reporting the HiveDeconv/free W1 ratio, to show the finite-n gain is not an artifact of one variance.\n",
+    "signals": [
+      "uniform",
+      "twobump",
+      "lowrank",
+      "mp"
+    ],
+    "ns": [
+      128,
+      512
+    ],
+    "var_mus": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "hive": {
+      "n_iters": 8,
+      "alpha": 0.7,
+      "n_samples": 256
+    },
+    "device": "cpu"
+  },
+  "rows": [
+    {
+      "signal": "uniform",
+      "n": 128,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.0444692113977654,
+      "hive_w1_std": 0.0034187169407951215,
+      "free_w1_mean": 0.03579468849674303,
+      "free_w1_std": 0.0036650450005601886,
+      "w1_ratio_hive_free": 1.2423410641445216
+    },
+    {
+      "signal": "uniform",
+      "n": 128,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.060215709874855396,
+      "hive_w1_std": 0.0059798363231192845,
+      "free_w1_mean": 0.05038588504767024,
+      "free_w1_std": 0.0053642682611438584,
+      "w1_ratio_hive_free": 1.1950908437528711
+    },
+    {
+      "signal": "uniform",
+      "n": 128,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.0792993625967833,
+      "hive_w1_std": 0.00787112523098624,
+      "free_w1_mean": 0.07766750186120244,
+      "free_w1_std": 0.008846431297235731,
+      "w1_ratio_hive_free": 1.0210108564904934
+    },
+    {
+      "signal": "uniform",
+      "n": 128,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.10400447395011692,
+      "hive_w1_std": 0.007871966893876701,
+      "free_w1_mean": 0.14154614133339977,
+      "free_w1_std": 0.016226292203936305,
+      "w1_ratio_hive_free": 0.7347743496952228
+    },
+    {
+      "signal": "uniform",
+      "n": 512,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.021724835972875493,
+      "hive_w1_std": 0.0010780604105357918,
+      "free_w1_mean": 0.017331530836524067,
+      "free_w1_std": 0.0007566516373972025,
+      "w1_ratio_hive_free": 1.2534862718008197
+    },
+    {
+      "signal": "uniform",
+      "n": 512,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.027068618408844492,
+      "hive_w1_std": 0.00209141954885819,
+      "free_w1_mean": 0.0255870716519511,
+      "free_w1_std": 0.0016506017222652847,
+      "w1_ratio_hive_free": 1.057902161569959
+    },
+    {
+      "signal": "uniform",
+      "n": 512,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.033251932987414135,
+      "hive_w1_std": 0.004353295124927892,
+      "free_w1_mean": 0.047185466631073744,
+      "free_w1_std": 0.0030012922119734046,
+      "w1_ratio_hive_free": 0.7047070922790503
+    },
+    {
+      "signal": "uniform",
+      "n": 512,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.03975427842053435,
+      "hive_w1_std": 0.006927987258976263,
+      "free_w1_mean": 0.10608191812338685,
+      "free_w1_std": 0.006547651949257518,
+      "w1_ratio_hive_free": 0.37475075039928135
+    },
+    {
+      "signal": "twobump",
+      "n": 128,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.0381769275163156,
+      "hive_w1_std": 0.0039536598294336155,
+      "free_w1_mean": 0.04486789608403367,
+      "free_w1_std": 0.006022649586681636,
+      "w1_ratio_hive_free": 0.8508740290566228
+    },
+    {
+      "signal": "twobump",
+      "n": 128,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.05247015605192904,
+      "hive_w1_std": 0.0063424391669922656,
+      "free_w1_mean": 0.08271636758197295,
+      "free_w1_std": 0.008977993317139244,
+      "w1_ratio_hive_free": 0.6343382523408134
+    },
+    {
+      "signal": "twobump",
+      "n": 128,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.07099306645614416,
+      "hive_w1_std": 0.010010794443895603,
+      "free_w1_mean": 0.15560433956912192,
+      "free_w1_std": 0.011567491629877634,
+      "w1_ratio_hive_free": 0.456240916241336
+    },
+    {
+      "signal": "twobump",
+      "n": 128,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.10961863319737104,
+      "hive_w1_std": 0.019124748250923248,
+      "free_w1_mean": 0.27983415943302786,
+      "free_w1_std": 0.015237144502943325,
+      "w1_ratio_hive_free": 0.3917271337404605
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.017997069478372665,
+      "hive_w1_std": 0.0011964799609733006,
+      "free_w1_mean": 0.036439438712669844,
+      "free_w1_std": 0.003367774365838026,
+      "w1_ratio_hive_free": 0.49388986532646995
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.02353466110180287,
+      "hive_w1_std": 0.0021928206878752796,
+      "free_w1_mean": 0.07579270014795116,
+      "free_w1_std": 0.005179682764223779,
+      "w1_ratio_hive_free": 0.31051355943068437
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.034728090988108286,
+      "hive_w1_std": 0.004259482974318866,
+      "free_w1_mean": 0.1481673307126991,
+      "free_w1_std": 0.007344812194515728,
+      "w1_ratio_hive_free": 0.2343842655534309
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.07168761270619486,
+      "hive_w1_std": 0.007905546798213814,
+      "free_w1_mean": 0.27045752145967505,
+      "free_w1_std": 0.00914730898542679,
+      "w1_ratio_hive_free": 0.2650605252880106
+    },
+    {
+      "signal": "lowrank",
+      "n": 128,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.03305589332151848,
+      "hive_w1_std": 0.0042749434416169884,
+      "free_w1_mean": 0.09785139089613074,
+      "free_w1_std": 0.006866116675913028,
+      "w1_ratio_hive_free": 0.3378173066196608
+    },
+    {
+      "signal": "lowrank",
+      "n": 128,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.046455362947299406,
+      "hive_w1_std": 0.007928241745535636,
+      "free_w1_mean": 0.16874479619328092,
+      "free_w1_std": 0.008534329574042654,
+      "w1_ratio_hive_free": 0.27529952920201023
+    },
+    {
+      "signal": "lowrank",
+      "n": 128,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.07113437377117965,
+      "hive_w1_std": 0.014160199256898744,
+      "free_w1_mean": 0.2768682060730613,
+      "free_w1_std": 0.010497439120631502,
+      "w1_ratio_hive_free": 0.25692503585048104
+    },
+    {
+      "signal": "lowrank",
+      "n": 128,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.11905567612024903,
+      "hive_w1_std": 0.023507714079806737,
+      "free_w1_mean": 0.43925320649596705,
+      "free_w1_std": 0.013163762820868416,
+      "w1_ratio_hive_free": 0.2710411087718312
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.019263377654352803,
+      "hive_w1_std": 0.0023674898294953166,
+      "free_w1_mean": 0.09249988587024559,
+      "free_w1_std": 0.004557580520491118,
+      "w1_ratio_hive_free": 0.20825298834827263
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.033437947145989404,
+      "hive_w1_std": 0.0038932029304073945,
+      "free_w1_mean": 0.16280317068030753,
+      "free_w1_std": 0.005364341420053309,
+      "w1_ratio_hive_free": 0.20538879560061304
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.06160055669880633,
+      "hive_w1_std": 0.005612279473682079,
+      "free_w1_mean": 0.27040990514172625,
+      "free_w1_std": 0.006366121546916676,
+      "w1_ratio_hive_free": 0.22780436488271566
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.11407409721162898,
+      "hive_w1_std": 0.007427624437085236,
+      "free_w1_mean": 0.43091779836706656,
+      "free_w1_std": 0.0066736952880002585,
+      "w1_ratio_hive_free": 0.26472356826268245
+    },
+    {
+      "signal": "mp",
+      "n": 128,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.03950130831608799,
+      "hive_w1_std": 0.004102349113258115,
+      "free_w1_mean": 0.037183319360003735,
+      "free_w1_std": 0.001752669063323869,
+      "w1_ratio_hive_free": 1.062339484370446
+    },
+    {
+      "signal": "mp",
+      "n": 128,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.05228062056548284,
+      "hive_w1_std": 0.006281411334529657,
+      "free_w1_mean": 0.0683156127882341,
+      "free_w1_std": 0.003938270342872548,
+      "w1_ratio_hive_free": 0.7652807086360068
+    },
+    {
+      "signal": "mp",
+      "n": 128,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.06522392061244361,
+      "hive_w1_std": 0.00957594801681958,
+      "free_w1_mean": 0.13338920303453303,
+      "free_w1_std": 0.007414849566022784,
+      "w1_ratio_hive_free": 0.48897451314375007
+    },
+    {
+      "signal": "mp",
+      "n": 128,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.08916411735403978,
+      "hive_w1_std": 0.009522913377523767,
+      "free_w1_mean": 0.25502920021057346,
+      "free_w1_std": 0.010496563909150495,
+      "w1_ratio_hive_free": 0.3496231697406353
+    },
+    {
+      "signal": "mp",
+      "n": 512,
+      "var_mu": 0.25,
+      "hive_w1_mean": 0.016386659261255643,
+      "hive_w1_std": 0.0013214155619280772,
+      "free_w1_mean": 0.0274165061465577,
+      "free_w1_std": 0.0010720170812648006,
+      "w1_ratio_hive_free": 0.5976931988948228
+    },
+    {
+      "signal": "mp",
+      "n": 512,
+      "var_mu": 0.5,
+      "hive_w1_mean": 0.020803940176703343,
+      "hive_w1_std": 0.0015527737315408484,
+      "free_w1_mean": 0.05899656262289017,
+      "free_w1_std": 0.0018333396995702926,
+      "w1_ratio_hive_free": 0.35262969996546184
+    },
+    {
+      "signal": "mp",
+      "n": 512,
+      "var_mu": 1.0,
+      "hive_w1_mean": 0.03146459745008972,
+      "hive_w1_std": 0.0037902807201225706,
+      "free_w1_mean": 0.12402212097707843,
+      "free_w1_std": 0.0029583555159184757,
+      "w1_ratio_hive_free": 0.25370149455761165
+    },
+    {
+      "signal": "mp",
+      "n": 512,
+      "var_mu": 2.0,
+      "hive_w1_mean": 0.05297476303960115,
+      "hive_w1_std": 0.00763154068151889,
+      "free_w1_mean": 0.24315832388849246,
+      "free_w1_std": 0.0035748072833217638,
+      "w1_ratio_hive_free": 0.21786119509482355
+    }
+  ],
+  "wall_time_s": 14277.339705228806
+}

@@ -1,0 +1,42 @@
+% E2d (M3): W1 error vs quantization bit-width under ORGANIC additive noise -- the round-off
+% N = quantize(S)-S of a real MNIST Gram matrix (additive by construction, known floor
+% var_mu = n*Delta^2/6, supplied without oracle knowledge). Solid = FinDeconv (seed error
+% bars), dashed = free deconvolution. FinDeconv wins at every bit-width; the largest relative
+% gain sits at intermediate precision (b=4-6). Colorblind-safe palette.
+% Data: analysis/data/e2d_{kernel_linear,kernel_rbf,weight_gram}.dat
+%   (cols: bits var_mu hive_w1 hive_w1_std free_w1 free_w1_std naive_w1 ratio)
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.9\linewidth, height=5.6cm,
+    xlabel={quantization bit-width $b$}, ylabel={$\mathcal{W}_1$ to full-precision spectrum},
+    ymode=log,
+    xtick={3,4,5,6,8}, xticklabels={3,4,5,6,8},
+    legend pos=south east, legend cell align=left, legend columns=2,
+    grid=both, grid style={gray!20},
+]
+% linear kernel
+\addplot[mark=*, color={rgb,255:red,0;green,158;blue,115}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=bits, y=hive_w1, y error=hive_w1_std] {../analysis/data/e2d_kernel_linear.dat};
+\addlegendentry{FinDeconv (linear)}
+\addplot[densely dashed, mark=o, color={rgb,255:red,0;green,158;blue,115}]
+    table[x=bits, y=free_w1] {../analysis/data/e2d_kernel_linear.dat};
+\addlegendentry{free (linear)}
+% RBF kernel
+\addplot[mark=square*, color={rgb,255:red,213;green,94;blue,0}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=bits, y=hive_w1, y error=hive_w1_std] {../analysis/data/e2d_kernel_rbf.dat};
+\addlegendentry{FinDeconv (RBF)}
+\addplot[densely dashed, mark=square, color={rgb,255:red,213;green,94;blue,0}]
+    table[x=bits, y=free_w1] {../analysis/data/e2d_kernel_rbf.dat};
+\addlegendentry{free (RBF)}
+% weight Gram
+\addplot[mark=triangle*, color={rgb,255:red,0;green,114;blue,178}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=bits, y=hive_w1, y error=hive_w1_std] {../analysis/data/e2d_weight_gram.dat};
+\addlegendentry{FinDeconv (weight)}
+\addplot[densely dashed, mark=triangle, color={rgb,255:red,0;green,114;blue,178}]
+    table[x=bits, y=free_w1] {../analysis/data/e2d_weight_gram.dat};
+\addlegendentry{free (weight)}
+\end{axis}
+\end{tikzpicture}

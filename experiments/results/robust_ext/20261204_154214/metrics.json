@@ -1,0 +1,815 @@
+{
+  "config": {
+    "name": "robust_ext",
+    "device": "cpu",
+    "signals": [
+      "twobump",
+      "lowrank"
+    ],
+    "ns": [
+      128,
+      256,
+      512
+    ],
+    "true_var": 0.5,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "hive": {
+      "n_iters": 8,
+      "alpha": 0.7,
+      "n_samples": 128
+    },
+    "families": {
+      "gue": {},
+      "t3": {},
+      "outlier": {
+        "frac": 0.02,
+        "amp": 5.0
+      },
+      "sparse": {
+        "keep": 0.1
+      }
+    }
+  },
+  "rows": [
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.2552053061187786,
+      "w1_std": 0.007877899325320898
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.08891716404278169,
+      "w1_std": 0.004575456516474837
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.051814803127241224,
+      "w1_std": 0.00688932234966823
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.051811621683925245,
+      "w1_std": 0.006852998498580909
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.253496547345732,
+      "w1_std": 0.007792205737244755
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.0805988202161766,
+      "w1_std": 0.006586019441619628
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.03618702992690358,
+      "w1_std": 0.003023894190918388
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.03619138462587699,
+      "w1_std": 0.002969498155779152
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.2535603354517835,
+      "w1_std": 0.00438622810879711
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.07665337186419549,
+      "w1_std": 0.0034237288467271337
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.024190185644181676,
+      "w1_std": 0.0033470567081944685
+    },
+    {
+      "family": "gue",
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.02419101087102434,
+      "w1_std": 0.0033596212151719177
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.42815133703224734,
+      "w1_std": 0.007205647667917788
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.17163587399687547,
+      "w1_std": 0.007283747394816149
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.045912127690046205,
+      "w1_std": 0.0069240976010359135
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.04584272655304163,
+      "w1_std": 0.006954094861896435
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.4271641061601377,
+      "w1_std": 0.006685685950962396
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.16598226204721495,
+      "w1_std": 0.006481430579429191
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.03733340354375928,
+      "w1_std": 0.006890681467714404
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.03721254319968899,
+      "w1_std": 0.006872315706863799
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.4280491977474378,
+      "w1_std": 0.003271432062971709
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.16322687898024302,
+      "w1_std": 0.002759050051078011
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.03420487167327701,
+      "w1_std": 0.003399084972451008
+    },
+    {
+      "family": "gue",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.03422323119122578,
+      "w1_std": 0.0034071662686748234
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.24756894076699884,
+      "w1_std": 0.012392249417471258
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.08113962684187892,
+      "w1_std": 0.01467932661123722
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.08519186757890533,
+      "w1_std": 0.010641541645989286
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.08527997675811849,
+      "w1_std": 0.01081249055005674
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.25388239566403126,
+      "w1_std": 0.008953836620417616
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.08008151651249018,
+      "w1_std": 0.009044845978839944
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.05707495613779521,
+      "w1_std": 0.00944493657345514
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.05704423135410327,
+      "w1_std": 0.009436905116796575
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.2506457511241261,
+      "w1_std": 0.003705635614223794
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.07159428114761388,
+      "w1_std": 0.0033751306531802413
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.03649947825374962,
+      "w1_std": 0.005290989359954468
+    },
+    {
+      "family": "t3",
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.03650186797742658,
+      "w1_std": 0.005276221645669367
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.4167238216674655,
+      "w1_std": 0.007365411446367895
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.15560097502607959,
+      "w1_std": 0.010762079194698347
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.08051312393396745,
+      "w1_std": 0.0140094181973293
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.08052815035404552,
+      "w1_std": 0.013840365780902081
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.42420914160394574,
+      "w1_std": 0.010124684652381262
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.16000603368267688,
+      "w1_std": 0.01336385398972137
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.05988965545342669,
+      "w1_std": 0.01728899313083274
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.05986102217373464,
+      "w1_std": 0.01735828078933086
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.4244027341498879,
+      "w1_std": 0.004646316107005797
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.15638461204640083,
+      "w1_std": 0.005320886407091272
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.03650625357445997,
+      "w1_std": 0.007741416907340457
+    },
+    {
+      "family": "t3",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.036497660075317774,
+      "w1_std": 0.007733188217717983
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.36061543992854317,
+      "w1_std": 0.009954390920828568
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.21191773174219647,
+      "w1_std": 0.007973820040495435
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.16277317442321398,
+      "w1_std": 0.014625797953317275
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.16283928567229655,
+      "w1_std": 0.014654445684111728
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.3782889653098283,
+      "w1_std": 0.009727776063359903
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.2185416233134411,
+      "w1_std": 0.010164432769428113
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.16753947359006033,
+      "w1_std": 0.008603262590275404
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.16750318318368956,
+      "w1_std": 0.008648136499949633
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.37623394698916146,
+      "w1_std": 0.005491642740771415
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.2098799372768247,
+      "w1_std": 0.005830459862440999
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.15529696501827384,
+      "w1_std": 0.006041831502042103
+    },
+    {
+      "family": "outlier",
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.15530321119634208,
+      "w1_std": 0.006042344563671193
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.5526514247419236,
+      "w1_std": 0.008676175301088072
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.31446888046037136,
+      "w1_std": 0.009360588552448175
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.17784588277717597,
+      "w1_std": 0.014149669405774008
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.17771820356717558,
+      "w1_std": 0.014044558505789312
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.5854758319908584,
+      "w1_std": 0.00752202790303234
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.33993700799470283,
+      "w1_std": 0.007263768517102453
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.20718355186222256,
+      "w1_std": 0.007723784618435716
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.20706622662489121,
+      "w1_std": 0.007738050754930515
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.5837310978377803,
+      "w1_std": 0.0042428370655989405
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.332154998462202,
+      "w1_std": 0.0042857606519109
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.2035909821609824,
+      "w1_std": 0.005982001228534912
+    },
+    {
+      "family": "outlier",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.2036245831872209,
+      "w1_std": 0.0059864870808508264
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.24495209004505974,
+      "w1_std": 0.013579687133039916
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.08001290557425048,
+      "w1_std": 0.010332670685678487
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.0952188568513234,
+      "w1_std": 0.01702548968829651
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.09524474702626676,
+      "w1_std": 0.01707376242162569
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.25092257216282526,
+      "w1_std": 0.009004608518945134
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.07725602889588332,
+      "w1_std": 0.011135924708318054
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.05487955197492694,
+      "w1_std": 0.007660692767643535
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.05486584294303208,
+      "w1_std": 0.00770710188719261
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.25307602585755495,
+      "w1_std": 0.0048487321360127355
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.07564356209775822,
+      "w1_std": 0.005780136697690661
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.030147746271245633,
+      "w1_std": 0.0018703462441529253
+    },
+    {
+      "family": "sparse",
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.03014156494101161,
+      "w1_std": 0.0018735361687589258
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "naive",
+      "w1_mean": 0.41966000538703063,
+      "w1_std": 0.012598258559069821
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "free",
+      "w1_mean": 0.15851976877824597,
+      "w1_std": 0.017366113916735832
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "phiinf8",
+      "w1_mean": 0.0742154887226931,
+      "w1_std": 0.01237504336292957
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 128,
+      "method": "hive8",
+      "w1_mean": 0.07414639031652306,
+      "w1_std": 0.01247258129571211
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "w1_mean": 0.42624108119137494,
+      "w1_std": 0.009908495475934186
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "w1_mean": 0.16233489626488934,
+      "w1_std": 0.011001867571820633
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "w1_mean": 0.04797402236733656,
+      "w1_std": 0.008619423014012558
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "w1_mean": 0.047966311099226645,
+      "w1_std": 0.008592029167178087
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "w1_mean": 0.4263760138057192,
+      "w1_std": 0.004342272709826616
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "w1_mean": 0.15979753372040437,
+      "w1_std": 0.006179438782425162
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "w1_mean": 0.028934364499624048,
+      "w1_std": 0.006098142178863259
+    },
+    {
+      "family": "sparse",
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "w1_mean": 0.028929487111143078,
+      "w1_std": 0.0060915432045995895
+    }
+  ],
+  "wall_time_s": 5099.4363713264465
+}

@@ -1,0 +1,25 @@
+% Per-eigenvalue finite-n bias profile |F_{n,k}-Phi_inf,k| at n=512, vs sorted-index fraction.
+% The bias concentrates at the spectral EDGES (index fraction near 0 and 1), consistent with the
+% slower Tracy-Widom edge scale; the bulk is comparatively flat. Mean over 5 noise seeds.
+% Data: analysis/data/bias_profile_{twobump,lowrank,mp}.dat (cols: idx_frac bias).
+% Traceable: passport/bias_scaling.md. Colorblind-safe palette.
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.9\linewidth, height=5.4cm,
+    xlabel={sorted eigenvalue index (fraction)},
+    ylabel={per-eigenvalue bias $|F_{n,k}-\Phi_{\infty,k}|$},
+    xmin=0, xmax=1,
+    legend pos=north east, legend cell align=left,
+    grid=both, grid style={gray!20},
+]
+\addplot[color={rgb,255:red,0;green,114;blue,178}, thick]
+    table[x=idx_frac, y=bias] {../analysis/data/bias_profile_twobump.dat};
+\addlegendentry{two-bump}
+\addplot[color={rgb,255:red,0;green,158;blue,115}, thick]
+    table[x=idx_frac, y=bias] {../analysis/data/bias_profile_lowrank.dat};
+\addlegendentry{low-rank}
+\addplot[color={rgb,255:red,204;green,121;blue,167}, thick]
+    table[x=idx_frac, y=bias] {../analysis/data/bias_profile_mp.dat};
+\addlegendentry{Marchenko--Pastur}
+\end{axis}
+\end{tikzpicture}

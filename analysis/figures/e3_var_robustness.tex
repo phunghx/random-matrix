@@ -1,0 +1,28 @@
+% E3: robustness to noise-variance misspecification (n=256 slice).
+% Data: analysis/data/e3_var_{lowrank,twobump,mp}.dat (cols: assumed_var hive_w1 free_w1 ratio)
+% y = W1 ratio (FinDeconv / free); below 1 = FinDeconv wins. True variance is 0.5 (vertical
+% line). Under-estimation (left) is safe; over-estimation by ~40% (assumed 0.7) crosses 1 and
+% the method loses. Colorblind-safe palette.
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.9\linewidth, height=5.6cm,
+    xlabel={assumed noise variance (true $=0.5$)},
+    ylabel={$\mathcal{W}_1$ ratio (FinDeconv\,/\,free)},
+    xtick={0.3,0.4,0.5,0.6,0.7},
+    ymin=0, ymax=4.4,
+    legend pos=north west, legend cell align=left,
+    grid=both, grid style={gray!20},
+]
+\addplot[densely dashed, black, thick, forget plot] coordinates {(0.3,1) (0.7,1)};
+\addplot[dotted, black, forget plot] coordinates {(0.5,0) (0.5,4.4)};
+\addplot[mark=triangle*, color={rgb,255:red,0;green,114;blue,178}, thick]
+    table[x=assumed_var, y=ratio] {../analysis/data/e3_var_twobump.dat};
+\addlegendentry{two-bump}
+\addplot[mark=*, color={rgb,255:red,0;green,158;blue,115}, thick]
+    table[x=assumed_var, y=ratio] {../analysis/data/e3_var_lowrank.dat};
+\addlegendentry{low-rank}
+\addplot[mark=diamond*, color={rgb,255:red,204;green,121;blue,167}, thick]
+    table[x=assumed_var, y=ratio] {../analysis/data/e3_var_mp.dat};
+\addlegendentry{Marchenko--Pastur}
+\end{axis}
+\end{tikzpicture}

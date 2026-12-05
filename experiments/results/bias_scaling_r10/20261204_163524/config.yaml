@@ -1,0 +1,24 @@
+# Major revision (Dec 2026): bias_scaling.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: bias_scaling_r10
+description: >
+  Finite-n bias characterization (reviewer M2/M3). Hold the signal MEASURE fixed and vary
+  only the quantization size n. Measure W1(F_n, Phi_inf), where Phi_inf is the n->infinity
+  forward limit estimated by the Monte-Carlo forward map at a large reference size n_ref, to
+  characterize the magnitude, the decay rate in n, and the eigenvalue location (bulk vs edge)
+  of the finite-n bias |Phi_inf - F_n| that HiveDeconv's first step subtracts (Eq. bias).
+  The analytic free-convolution map (free_forward) is reported once as an independent
+  cross-check of the high-n MC reference.
+
+var_mu: 0.5
+signals: [twobump, lowrank, mp]
+ns: [64, 128, 256, 512, 1024]
+n_ref: 2048              # high-n MC reference for Phi_inf
+m: 256                   # MC samples for F_n on the curve (n <= 512)
+m_large_n: 128           # MC samples for n >= 1024 (accuracy flat above ~64; saves compute)
+m_ref: 512               # MC samples for the n_ref reference
+profile_n: 512           # n at which to record the per-eigenvalue bias profile
+measure_seed: 0          # fixes the signal measure (one draw)
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # noise seeds for F_n -> bias error bars
+slope_fit_ns: [64, 128, 256, 512]   # ns used for the log-log decay-slope fit (well below n_ref)
+device: cpu

@@ -1,0 +1,21 @@
+# Major revision (Dec 2026): moment_nodes.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: moment_nodes_r10
+description: >
+  Moment/cumulant free-deconvolution baseline (Rao-Edelman) n_nodes sweep on the same
+  E1 observations. Shows the moment method's ceiling: more quadrature nodes do not let it
+  catch HiveDeconv, because high-order empirical moments are ill-conditioned. Compared
+  against free deconvolution and HiveDeconv (n_iters=8). [reviewer R2.8]
+
+var_mu: 0.5
+ns: [16, 64, 256, 512]
+signals: [uniform, twobump, lowrank, mp]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+n_nodes_grid: [6, 12, 20]
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+
+device: cpu

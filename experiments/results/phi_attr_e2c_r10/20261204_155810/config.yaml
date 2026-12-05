@@ -1,0 +1,20 @@
+# Major revision (Dec 2026): e2c.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: e2c_ggn_r10
+description: >
+  Feature-Gram (GGN/Fisher) spectrum recovery under genuine minibatch (Wishart-type) noise
+  from a trained MNIST MLP. HiveDeconv assumes additive GUE with a batch-only var estimate;
+  this stress-tests the method under real, non-invariant, signal-dependent noise.
+
+hidden: 256
+epochs: 2
+n_full: 20000
+batch_sizes: [32, 64, 128, 256, 512]   # span noisy (B<n) -> clean (B>n) regimes
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+
+device: cpu

@@ -1,0 +1,22 @@
+name: e2_ml
+description: >
+  E2 on CIFAR-10 signal spectra (reviewer M4: a second real dataset beyond MNIST). Same
+  additive signal+GUE-noise protocol as the MNIST E2: linear/RBF kernel Gram and trained-MLP
+  weight Gram, variance-normalized (var_mu = 1/SNR), swept over SNR. Run separately from the
+  MNIST e2.yaml; writes e2_cifar10_*.dat.
+
+datasets: [cifar10]
+kernels: [linear, rbf]
+kernel_ns: [128, 256, 512]
+weight_hidden: 256
+weight_epochs: 2
+
+var_mus: [0.25, 0.5, 1.0, 2.0]   # SNR = 1/var_mu = {4, 2, 1, 0.5}
+seeds: [0, 1, 2, 3, 4]
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+
+device: cuda:3

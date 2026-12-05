@@ -1,0 +1,23 @@
+# Major revision (Dec 2026): e2.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: e2_ml_r10
+description: >
+  Real ML matrices, additive signal+GUE-noise model. Signal spectra come from MNIST
+  kernel Gram matrices (linear/RBF) and a trained MLP's first-layer weight Gram, each
+  variance-normalized so var_mu = 1/SNR. Sweep SNR; compare HiveDeconv vs free deconv vs
+  naive. Doubles as the SNR-sweep ablation.
+
+kernels: [linear, rbf]
+kernel_ns: [128, 256, 512]
+weight_hidden: 256
+weight_epochs: 2
+
+var_mus: [0.25, 0.5, 1.0, 2.0]   # SNR = 1/var_mu = {4, 2, 1, 0.5}
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+
+device: cpu

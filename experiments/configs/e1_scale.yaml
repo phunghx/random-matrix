@@ -1,0 +1,20 @@
+name: e1_synthetic
+description: >
+  E1 scaling run (reviewer M4): the same synthetic deconvolution at large matrix sizes
+  n in {1024, 2048} to demonstrate ML-scale relevance. Monte-Carlo forward-map samples are
+  reduced to n_samples=64 (the ablation shows accuracy is flat above m~64) to keep the
+  O(m*n^3) cost feasible; adaptive chunking keeps n=2048 within 16 GiB. Writes a separate
+  e1_*_scale.dat so the published n<=512 curves are not overwritten.
+
+var_mu: 0.5
+ns: [1024, 2048]
+signals: [uniform, twobump, lowrank, mp]
+seeds: [0, 1, 2, 3, 4]
+data_suffix: "_scale"
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 64
+
+device: cuda:1

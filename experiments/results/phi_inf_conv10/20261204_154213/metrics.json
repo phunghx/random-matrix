@@ -1,0 +1,1436 @@
+{
+  "config": {
+    "name": "phi_inf_conv10",
+    "device": "cpu",
+    "signals": [
+      "twobump",
+      "lowrank"
+    ],
+    "ns": [
+      256,
+      512
+    ],
+    "var": 0.5,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_iters": 8,
+    "alpha": 0.7,
+    "n_samples": 128,
+    "converged": true,
+    "max_iters": 150,
+    "conv_tol": 1e-08,
+    "dat_name": "phi_inf_control.dat"
+  },
+  "rows": [
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 0,
+      "w1": 0.25891119711758814
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 0,
+      "w1": 0.08079335923706382
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 0,
+      "w1": 0.027902436131860837
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 0,
+      "w1": 0.055142211413709286
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 0,
+      "w1": 0.028082450862625126
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 1,
+      "w1": 0.24887413523912638
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 1,
+      "w1": 0.07654449152355414
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 1,
+      "w1": 0.030785556042146132
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 1,
+      "w1": 0.06776446644422313
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 1,
+      "w1": 0.030863166636015613
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 2,
+      "w1": 0.24971253227124576
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 2,
+      "w1": 0.07922076832828315
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 2,
+      "w1": 0.03529833395106577
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 2,
+      "w1": 0.07321165812292099
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 2,
+      "w1": 0.03532326469289611
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 3,
+      "w1": 0.2582254247224587
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 3,
+      "w1": 0.08464557194269098
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 3,
+      "w1": 0.0413282061692636
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 3,
+      "w1": 0.08220580378223705
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 3,
+      "w1": 0.041440716357092656
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 4,
+      "w1": 0.25394939112229353
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 4,
+      "w1": 0.08378108463112613
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 4,
+      "w1": 0.03747382665373527
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 4,
+      "w1": 0.07239226619953226
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 4,
+      "w1": 0.03747802376085451
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 5,
+      "w1": 0.24695935366245533
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 5,
+      "w1": 0.07719058300682885
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 5,
+      "w1": 0.034900457435370943
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 5,
+      "w1": 0.07074682038964888
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 5,
+      "w1": 0.03508320460802821
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 6,
+      "w1": 0.25283837575830204
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 6,
+      "w1": 0.07966128792756706
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 6,
+      "w1": 0.03286358104875633
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 6,
+      "w1": 0.0823699382548281
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 6,
+      "w1": 0.032894686238632107
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 7,
+      "w1": 0.2530426821142454
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 7,
+      "w1": 0.07653015969769168
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 7,
+      "w1": 0.03727888297792849
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 7,
+      "w1": 0.06250140669018969
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 7,
+      "w1": 0.03703774596587106
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 8,
+      "w1": 0.2496307100077904
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 8,
+      "w1": 0.07637026518180505
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 8,
+      "w1": 0.03543534924442363
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 8,
+      "w1": 0.07890899660780848
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 8,
+      "w1": 0.03524576426880366
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "naive",
+      "seed": 9,
+      "w1": 0.24488543956407674
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "free",
+      "seed": 9,
+      "w1": 0.07389441625246232
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 9,
+      "w1": 0.0338063459293059
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 9,
+      "w1": 0.06571472344023277
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "method": "hive8",
+      "seed": 9,
+      "w1": 0.03368539001611483
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 0,
+      "w1": 0.256324133214131
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 0,
+      "w1": 0.07850451296934913
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 0,
+      "w1": 0.02368420547454461
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 0,
+      "w1": 0.05801395054176593
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 0,
+      "w1": 0.023710470309854674
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 1,
+      "w1": 0.2500175758246422
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 1,
+      "w1": 0.07474601925560333
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 1,
+      "w1": 0.02333106108038828
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 1,
+      "w1": 0.060215054408594974
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 1,
+      "w1": 0.02327797650460558
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 2,
+      "w1": 0.2543957892870537
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 2,
+      "w1": 0.07619474094304
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 2,
+      "w1": 0.02443986513716877
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 2,
+      "w1": 0.0570211901636168
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 2,
+      "w1": 0.02445160354237237
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 3,
+      "w1": 0.259104453271255
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 3,
+      "w1": 0.08157065610634452
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 3,
+      "w1": 0.027378451180488067
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 3,
+      "w1": 0.05965333738469838
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 3,
+      "w1": 0.027400666884703953
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 4,
+      "w1": 0.25076440896007535
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 4,
+      "w1": 0.07402057812170598
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 4,
+      "w1": 0.025428510685063348
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 4,
+      "w1": 0.055664236179947355
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 4,
+      "w1": 0.025392997488652636
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 5,
+      "w1": 0.25121702196528206
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 5,
+      "w1": 0.07582993275698896
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 5,
+      "w1": 0.023316050093872942
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 5,
+      "w1": 0.0538403991827847
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 5,
+      "w1": 0.02324012525061537
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 6,
+      "w1": 0.25097007602339966
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 6,
+      "w1": 0.07624078804084689
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 6,
+      "w1": 0.020358926191562418
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 6,
+      "w1": 0.05716684534907905
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 6,
+      "w1": 0.020325721464939724
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 7,
+      "w1": 0.25154493945294154
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 7,
+      "w1": 0.07328536943673877
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 7,
+      "w1": 0.020476157832601198
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 7,
+      "w1": 0.052471035476583
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 7,
+      "w1": 0.02044214781902765
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 8,
+      "w1": 0.2508794120400827
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 8,
+      "w1": 0.07354790803107858
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 8,
+      "w1": 0.0229355428804588
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 8,
+      "w1": 0.05754391194633138
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 8,
+      "w1": 0.02286264200547134
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "naive",
+      "seed": 9,
+      "w1": 0.24728517520345888
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "free",
+      "seed": 9,
+      "w1": 0.07287156311415036
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 9,
+      "w1": 0.023386192734935196
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 9,
+      "w1": 0.05661179121267308
+    },
+    {
+      "signal": "twobump",
+      "n": 512,
+      "method": "hive8",
+      "seed": 9,
+      "w1": 0.023373643569464274
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 0,
+      "w1": 0.4355271293011043
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 0,
+      "w1": 0.17236104953848447
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 0,
+      "w1": 0.04365377972584478
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 0,
+      "w1": 0.06263686910833421
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 0,
+      "w1": 0.04378419995393769
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 1,
+      "w1": 0.42480353873224497
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 1,
+      "w1": 0.16203180820003416
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 1,
+      "w1": 0.03061882315453094
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 1,
+      "w1": 0.0736010174264157
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 1,
+      "w1": 0.030690357380485887
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 2,
+      "w1": 0.42655544904386866
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 2,
+      "w1": 0.16192682387617874
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 2,
+      "w1": 0.027602549772316527
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 2,
+      "w1": 0.06902249920782141
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 2,
+      "w1": 0.02763441964526714
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 3,
+      "w1": 0.4364922418572416
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 3,
+      "w1": 0.17305494102731234
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 3,
+      "w1": 0.04680235603195894
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 3,
+      "w1": 0.08012246696658465
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 3,
+      "w1": 0.046712446982181674
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 4,
+      "w1": 0.4254843681787466
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 4,
+      "w1": 0.16132799110655316
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 4,
+      "w1": 0.03597740542511968
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 4,
+      "w1": 0.05746140165757237
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 4,
+      "w1": 0.035999323781602866
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 5,
+      "w1": 0.42114716490424153
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 5,
+      "w1": 0.15832425672990516
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 5,
+      "w1": 0.03329933078203781
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 5,
+      "w1": 0.07858314946688608
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 5,
+      "w1": 0.03343631417957124
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 6,
+      "w1": 0.4282853055243206
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 6,
+      "w1": 0.16871637510455453
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 6,
+      "w1": 0.04166848950840625
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 6,
+      "w1": 0.08043641807000432
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 6,
+      "w1": 0.041810801082714885
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 7,
+      "w1": 0.42299915649602643
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 7,
+      "w1": 0.159985808345339
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 7,
+      "w1": 0.03757140695185976
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 7,
+      "w1": 0.05681645505157251
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 7,
+      "w1": 0.03775155161120785
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 8,
+      "w1": 0.42788245417812176
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 8,
+      "w1": 0.1644347623276197
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 8,
+      "w1": 0.041824478016791226
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 8,
+      "w1": 0.07333628215039167
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 8,
+      "w1": 0.04207803828080306
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "naive",
+      "seed": 9,
+      "w1": 0.4199767683431823
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "free",
+      "seed": 9,
+      "w1": 0.1598500106202997
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf8",
+      "seed": 9,
+      "w1": 0.03949319352542175
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "phiinf_conv",
+      "seed": 9,
+      "w1": 0.08223249615647614
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "method": "hive8",
+      "seed": 9,
+      "w1": 0.0395272258007677
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 0,
+      "w1": 0.4335038107680953
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 0,
+      "w1": 0.16558561840158292
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 0,
+      "w1": 0.03437063043616475
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 0,
+      "w1": 0.06311628478333195
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 0,
+      "w1": 0.03432009931527623
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 1,
+      "w1": 0.42801554913647694
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 1,
+      "w1": 0.16280376232639285
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 1,
+      "w1": 0.03326630511863247
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 1,
+      "w1": 0.05978637851510731
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 1,
+      "w1": 0.033125912615991876
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 2,
+      "w1": 0.4283626726536762
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 2,
+      "w1": 0.1623521997699482
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 2,
+      "w1": 0.02880559218991848
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 2,
+      "w1": 0.05673882137684319
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 2,
+      "w1": 0.028650379848070964
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 3,
+      "w1": 0.43490674733849455
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 3,
+      "w1": 0.170675482665565
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 3,
+      "w1": 0.04368746629856374
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 3,
+      "w1": 0.07053897703738952
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 3,
+      "w1": 0.043554329379186796
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 4,
+      "w1": 0.4221633750624171
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 4,
+      "w1": 0.15794802182501688
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 4,
+      "w1": 0.03250847344769399
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 4,
+      "w1": 0.059993976448248415
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 4,
+      "w1": 0.032396591145528855
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 5,
+      "w1": 0.4266064905501628
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 5,
+      "w1": 0.16428937028977544
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 5,
+      "w1": 0.04096874287194848
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 5,
+      "w1": 0.07893441962509562
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 5,
+      "w1": 0.04082786343558362
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 6,
+      "w1": 0.42738200998562204
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 6,
+      "w1": 0.1617058623593402
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 6,
+      "w1": 0.03300275741603584
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 6,
+      "w1": 0.06730920266408039
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 6,
+      "w1": 0.032982492878988016
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 7,
+      "w1": 0.42730416405942206
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 7,
+      "w1": 0.16198645825639585
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 7,
+      "w1": 0.03434726815196499
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 7,
+      "w1": 0.06957738125322718
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 7,
+      "w1": 0.034255207469186894
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 8,
+      "w1": 0.4282508692691487
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 8,
+      "w1": 0.16261386622177115
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 8,
+      "w1": 0.03526804657270699
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 8,
+      "w1": 0.05047263129967516
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 8,
+      "w1": 0.035184563390985135
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "naive",
+      "seed": 9,
+      "w1": 0.4211282622665953
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "free",
+      "seed": 9,
+      "w1": 0.15855283106214468
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf8",
+      "seed": 9,
+      "w1": 0.033071499902653845
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "phiinf_conv",
+      "seed": 9,
+      "w1": 0.05978622655122045
+    },
+    {
+      "signal": "lowrank",
+      "n": 512,
+      "method": "hive8",
+      "seed": 9,
+      "w1": 0.033004055589640105
+    }
+  ]
+}

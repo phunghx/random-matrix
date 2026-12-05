@@ -1,0 +1,17 @@
+name: var_est
+# Variance-estimation error propagation (major revision, R#1). The observation is
+# drawn once at the true sigma^2 per seed; each cell deconvolves the SAME
+# observation at sigma_tilde^2 = ratio * sigma^2 (deployment: sigma^2 comes from a
+# known noise floor / calibration, and may be off).
+device: cpu
+signals: [twobump, lowrank]
+ns: [128, 256]
+var: 0.5
+ratios: [0.5, 0.75, 0.9, 1.0, 1.1, 1.25, 1.5]
+# Replicate mode: sigma^2 estimated from a second independent noisy copy
+# (src/noise_var.py), then each method deconvolves the same observation.
+replicate: true
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+n_iters: 8
+alpha: 0.7
+n_samples: 128

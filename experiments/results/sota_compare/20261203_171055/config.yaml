@@ -1,0 +1,17 @@
+# Major revision (Dec 2026): sota_compare.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: sota_compare_r10
+description: >
+  Head-to-head SOTA comparison on the same sampled observations as E1. Arena A: spectrum
+  Wasserstein-1 (naive, Ledoit-Wolf variance-matched shrinkage, RIE eigenvalues, moment/
+  cumulant free deconv, subordination free deconv, HiveDeconv). Arena B: matrix Frobenius
+  reconstruction (naive, free, RIE, HiveDeconv, oracle RIE). Same seeds/var as E1.
+var_mu: 0.5
+ns: [16, 32, 64, 128, 256, 512]
+signals: [uniform, twobump, lowrank, mp]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+device: cpu

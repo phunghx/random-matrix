@@ -1,0 +1,21 @@
+# Major revision (Dec 2026): abl_sigma_iters.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: abl_sigma_iters_r10
+description: >
+  B-b ablation: interaction between noise level (var_mu = sigma^2) and the number of damped
+  fixed-point steps (n_iters). Tests whether the early-stopping elbow is noise-dependent and
+  whether the n_iters=8 default is robust across sigma^2. The var_mu=0.5 column reproduces the
+  signed-off single-noise U-curve (ablation/20260616_190031) as a built-in consistency check.
+
+signal: lowrank
+n: 256
+alpha: 0.7
+n_samples: 512
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+var_grid: [0.125, 0.25, 0.5, 1.0, 2.0]      # sigma^2 sweep (default 0.5 in the middle)
+n_iters_grid: [0, 1, 2, 3, 5, 8, 15, 30]    # same U-curve grid as abl.yaml
+
+default_n_iters: 8                           # operating point whose robustness we report
+
+device: cpu

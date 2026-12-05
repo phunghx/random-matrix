@@ -1,0 +1,13 @@
+name: m_budget
+# MC budget check (major revision, R#2 "MC budget statement"): hive W1 vs the
+# Monte-Carlo sample count m at the n-scales used by the 10-seed re-runs.
+# Establishes the flat region justifying m=128 (E2/E2d) and m=64 (E1-scale).
+signals: [lowrank, twobump]
+ns: [256, 512]
+var_mu: 0.5
+ms: [32, 64, 128, 256, 512]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+hive:
+  n_iters: 8
+  alpha: 0.7
+device: cpu

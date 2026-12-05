@@ -1,0 +1,20 @@
+# Major revision (Dec 2026): e1.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: e1_synthetic_r10
+description: >
+  Synthetic additive spectral deconvolution. Recover planted signal spectra from
+  signal + scaled-GUE noise. Compare HiveDeconv (few damped fixed-point steps) vs free
+  additive deconvolution vs naive (observed). Pre-registered GO/NO-GO gate.
+
+var_mu: 0.5
+ns: [16, 32, 64, 128, 256, 512]
+signals: [uniform, twobump, lowrank, mp]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+# HiveDeconv estimator (bias-correction regime; do NOT iterate to convergence)
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+
+device: cpu

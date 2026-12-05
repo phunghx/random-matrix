@@ -1,0 +1,25 @@
+# Major revision (Dec 2026): e3.yaml re-run with 10 seeds on CPU from a clean commit;
+# every other setting is unchanged.
+name: e3_robustness_r10
+description: >
+  Robustness of HiveDeconv to noise-model misspecification. HiveDeconv always ASSUMES
+  GUE noise with an assumed variance; the true noise may differ in variance or family.
+  Tests whether the finite-n advantage over free deconvolution survives.
+
+true_var: 0.5
+ns: [128, 256]
+signals: [twobump, lowrank, mp]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+# (A) variance mismatch: true family = gue, true var = true_var, methods assume these vars
+assumed_vars: [0.3, 0.4, 0.5, 0.6, 0.7]
+
+# (B) family mismatch: true noise family varies, methods assume gue + true_var
+true_families: [gue, goe, bernoulli, uniform_spec]
+
+hive:
+  n_iters: 8
+  alpha: 0.7
+  n_samples: 512
+
+device: cpu

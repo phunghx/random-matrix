@@ -1,0 +1,46 @@
+% SOTA Arena A: spectrum recovery (W1 to true) vs n, low-rank signal, all baselines.
+% Data: analysis/data/sota_spec_lowrank.dat
+% (cols: n naive_w1 naive_w1_std lw_w1 lw_w1_std rie_w1 rie_w1_std
+%        moment_w1 moment_w1_std free_w1 free_w1_std hive_w1 hive_w1_std)
+% Wong colorblind-safe palette; error bars are std over 5 seeds.
+% Honest story: on a spiky low-rank spectrum the RIE family (eigenvector-overlap
+% correction) is strongest; the well-conditioned adaptive-eta RIE matches/beats
+% FinDeconv at most n (best at 32,64,512), FinDeconv leading only at 128,256.
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.9\linewidth, height=5.4cm,
+    xlabel={matrix size $n$}, ylabel={$\mathcal{W}_1$ to true spectrum},
+    xmode=log, log basis x=2, xtick={16,32,64,128,256,512},
+    ymin=0,
+    legend cell align=left, legend columns=3,
+    legend style={at={(0.5,-0.28)}, anchor=north, font=\footnotesize,
+                  /tikz/every even column/.append style={column sep=6pt}},
+    grid=both, grid style={gray!20},
+]
+\addplot[mark=square*, color=black, thick]
+    table[x=n, y=naive_w1] {../analysis/data/sota_spec_lowrank.dat};
+\addlegendentry{naive}
+\addplot[mark=diamond*, color={rgb,255:red,204;green,121;blue,167}, thick]
+    table[x=n, y=lw_w1] {../analysis/data/sota_spec_lowrank.dat};
+\addlegendentry{Ledoit--Wolf}
+\addplot[mark=pentagon*, color={rgb,255:red,86;green,180;blue,233}, thick]
+    table[x=n, y=moment_w1] {../analysis/data/sota_spec_lowrank.dat};
+\addlegendentry{moment (Rao--Edelman)}
+\addplot[mark=triangle*, color={rgb,255:red,230;green,159;blue,0}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=rie_w1, y error=rie_w1_std] {../analysis/data/sota_spec_lowrank.dat};
+\addlegendentry{additive RIE ($\times2$)}
+\addplot[mark=otimes*, color={rgb,255:red,213;green,94;blue,0}, thick, densely dashed,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=rie_adapt, y error=rie_adapt_std] {../analysis/data/rie_adaptive_lowrank.dat};
+\addlegendentry{adaptive RIE}
+\addplot[mark=triangle*, color={rgb,255:red,0;green,114;blue,178}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=free_w1, y error=free_w1_std] {../analysis/data/sota_spec_lowrank.dat};
+\addlegendentry{free deconvolution}
+\addplot[mark=*, color={rgb,255:red,0;green,158;blue,115}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=hive_w1, y error=hive_w1_std] {../analysis/data/sota_spec_lowrank.dat};
+\addlegendentry{FinDeconv}
+\end{axis}
+\end{tikzpicture}

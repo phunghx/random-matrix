@@ -1,0 +1,15 @@
+name: runtime_cost
+# Runtime / computational cost (major revision, R#1 + R#4). Times every spectrum
+# estimator (free, lw, rie, rie_adapt, moment, phiinf8, hive8) per call and records
+# peak memory; fits log-log slopes to verify the stated scaling (hive8 O(m n^3)).
+# m=512 is the paper's default; 32 and 128 are the budgets m_budget.yaml supports.
+# Run alone on the machine (lane C), with a fixed thread count.
+device: cpu
+signal: twobump
+var: 0.5
+ns: [128, 256, 512, 1024, 2048]
+ms: [32, 128, 512]
+reps: 3
+seed: 0
+n_iters: 8
+alpha: 0.7

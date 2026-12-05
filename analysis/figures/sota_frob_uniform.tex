@@ -1,0 +1,37 @@
+% SOTA Arena B: matrix reconstruction error ||Xi - S||_F / ||S||_F vs n, uniform signal.
+% Data: analysis/data/sota_frob_uniform.dat
+% (cols: n naive_fro naive_fro_std free_fro free_fro_std rie_fro rie_fro_std
+%        hive_fro hive_fro_std oracle_fro oracle_fro_std)
+% Wong colorblind-safe palette; error bars are std over 5 seeds.
+% Honest story: for MATRIX (not spectrum) reconstruction the rotational-invariant
+% estimator (additive RIE) is near-optimal -- closest to the oracle and below the
+% spectrum-optimal methods (free, FinDeconv). Complementary estimands.
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.9\linewidth, height=5.4cm,
+    xlabel={matrix size $n$}, ylabel={$\|\Xi-S\|_F/\|S\|_F$},
+    xmode=log, log basis x=2, xtick={16,32,64},
+    ymin=0,
+    legend pos=north east, legend cell align=left,
+    grid=both, grid style={gray!20},
+]
+\addplot[mark=square*, color=black, thick]
+    table[x=n, y=naive_fro] {../analysis/data/sota_frob_uniform.dat};
+\addlegendentry{naive}
+\addplot[mark=triangle*, color={rgb,255:red,0;green,114;blue,178}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=free_fro, y error=free_fro_std] {../analysis/data/sota_frob_uniform.dat};
+\addlegendentry{free deconvolution}
+\addplot[mark=*, color={rgb,255:red,0;green,158;blue,115}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=hive_fro, y error=hive_fro_std] {../analysis/data/sota_frob_uniform.dat};
+\addlegendentry{FinDeconv}
+\addplot[mark=triangle*, color={rgb,255:red,230;green,159;blue,0}, thick,
+         error bars/.cd, y dir=both, y explicit]
+    table[x=n, y=rie_fro, y error=rie_fro_std] {../analysis/data/sota_frob_uniform.dat};
+\addlegendentry{additive RIE}
+\addplot[mark=o, color={rgb,255:red,213;green,94;blue,0}, thick, dashed]
+    table[x=n, y=oracle_fro] {../analysis/data/sota_frob_uniform.dat};
+\addlegendentry{oracle RIE}
+\end{axis}
+\end{tikzpicture}

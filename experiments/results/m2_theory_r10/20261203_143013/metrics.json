@@ -1,0 +1,190 @@
+{
+  "config": {
+    "name": "m2_theory_r10",
+    "var_mu": 0.5,
+    "device": "cpu",
+    "jac_signals": [
+      "twobump",
+      "lowrank",
+      "mp"
+    ],
+    "jac_ns": [
+      64,
+      128,
+      256
+    ],
+    "m_jac": 512,
+    "alpha": 0.7,
+    "perturb_eps": 0.05,
+    "conv_steps": 30,
+    "realize_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88,
+      99,
+      110
+    ],
+    "var_signal": "lowrank",
+    "var_ns": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "n_noise_draws": 400,
+    "n_est_draws": 100,
+    "hive_n_iters": 8,
+    "hive_m": 256,
+    "var_base_seed": 5000
+  },
+  "thmA_jacobian": [
+    {
+      "signal": "twobump",
+      "n": 64,
+      "perron_eig": 0.9999999999999997,
+      "max_rowsum_dev": 4.107825191113079e-15,
+      "max_colsum_dev": 3.552713678800501e-15,
+      "spectral_gap": 0.929903155478355,
+      "predicted_rate": 1.0056133263745042,
+      "observed_rate": 0.9963655639556924,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.300000000005365
+    },
+    {
+      "signal": "twobump",
+      "n": 128,
+      "perron_eig": 1.0000000000000004,
+      "max_rowsum_dev": 3.552713678800501e-15,
+      "max_colsum_dev": 3.1086244689504383e-15,
+      "spectral_gap": 0.9438697881439231,
+      "predicted_rate": 1.0042537135063294,
+      "observed_rate": 0.9923181308355431,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.3000000000066937
+    },
+    {
+      "signal": "twobump",
+      "n": 256,
+      "perron_eig": 1.0000000000000004,
+      "max_rowsum_dev": 3.774758283725532e-15,
+      "max_colsum_dev": 3.3306690738754696e-15,
+      "spectral_gap": 0.9387979259892395,
+      "predicted_rate": 1.0034031839859052,
+      "observed_rate": 0.992130776796744,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.3000000000072749
+    },
+    {
+      "signal": "lowrank",
+      "n": 64,
+      "perron_eig": 0.9999999999999998,
+      "max_rowsum_dev": 4.440892098500626e-15,
+      "max_colsum_dev": 4.218847493575595e-15,
+      "spectral_gap": 0.9528496398785451,
+      "predicted_rate": 1.0040127269167587,
+      "observed_rate": 0.9931542489458242,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.3000000000031472
+    },
+    {
+      "signal": "lowrank",
+      "n": 128,
+      "perron_eig": 1.0,
+      "max_rowsum_dev": 3.774758283725532e-15,
+      "max_colsum_dev": 3.3306690738754696e-15,
+      "spectral_gap": 0.948816514674399,
+      "predicted_rate": 1.0035424574554974,
+      "observed_rate": 0.9920883800673828,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.30000000000445814
+    },
+    {
+      "signal": "lowrank",
+      "n": 256,
+      "perron_eig": 0.9999999999999991,
+      "max_rowsum_dev": 4.6629367034256575e-15,
+      "max_colsum_dev": 3.774758283725532e-15,
+      "spectral_gap": 0.9481584413627961,
+      "predicted_rate": 1.0046096714034387,
+      "observed_rate": 0.993275214962847,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.3000000000065418
+    },
+    {
+      "signal": "mp",
+      "n": 64,
+      "perron_eig": 1.0000000000000013,
+      "max_rowsum_dev": 3.552713678800501e-15,
+      "max_colsum_dev": 3.1086244689504383e-15,
+      "spectral_gap": 0.7165447908921587,
+      "predicted_rate": 1.0048462177981146,
+      "observed_rate": 0.9928963865806194,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.3000000000032666
+    },
+    {
+      "signal": "mp",
+      "n": 128,
+      "perron_eig": 1.0000000000000013,
+      "max_rowsum_dev": 3.885780586188048e-15,
+      "max_colsum_dev": 3.1086244689504383e-15,
+      "spectral_gap": 0.7479820707589305,
+      "predicted_rate": 1.0035525343873066,
+      "observed_rate": 0.9955882390513653,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.3000000000046776
+    },
+    {
+      "signal": "mp",
+      "n": 256,
+      "perron_eig": 1.000000000000002,
+      "max_rowsum_dev": 3.6637359812630166e-15,
+      "max_colsum_dev": 3.3306690738754696e-15,
+      "spectral_gap": 0.7463679808144782,
+      "predicted_rate": 1.0039285083226206,
+      "observed_rate": 0.9960816374204186,
+      "trace_rate_predicted": 0.30000000000000004,
+      "trace_rate_observed": 0.300000000005998
+    }
+  ],
+  "thmB_variance": [
+    {
+      "n": 64,
+      "nvar_eig_max": 0.7290504205080202,
+      "nvar_eig_bulk": 0.06443119489123567,
+      "nvar_eig_edge": 0.31254673009392353,
+      "nvar_est_max": 3.7327270559072403,
+      "nvar_est_bulk": 0.5709921821138645
+    },
+    {
+      "n": 128,
+      "nvar_eig_max": 0.7434542759394295,
+      "nvar_eig_bulk": 0.03637863782582885,
+      "nvar_eig_edge": 0.22271264017656248,
+      "nvar_est_max": 4.526460855268864,
+      "nvar_est_bulk": 0.5512461691401305
+    },
+    {
+      "n": 256,
+      "nvar_eig_max": 0.6151759958854301,
+      "nvar_eig_bulk": 0.02077658846983953,
+      "nvar_eig_edge": 0.1283922103781164,
+      "nvar_est_max": 4.463256117425663,
+      "nvar_est_bulk": 0.4706954415757689
+    },
+    {
+      "n": 512,
+      "nvar_eig_max": 0.7910169737606998,
+      "nvar_eig_bulk": 0.010855367784911524,
+      "nvar_eig_edge": 0.08949262352147613,
+      "nvar_est_max": 4.096438542581347,
+      "nvar_est_bulk": 0.3308074770514596
+    }
+  ],
+  "wall_time_s": 23008.983917474747
+}

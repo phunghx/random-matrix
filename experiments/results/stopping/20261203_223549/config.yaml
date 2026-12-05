@@ -1,0 +1,14 @@
+name: stopping
+# Discrepancy-principle stopping rule (major revision, R#4). One t_max-step run per
+# (signal, n, seed) gives the W1 curve, the fixed-8 default, the best fixed step count, and
+# the discrepancy stop for every tau. E1 seeding contract; m=128 (accuracy is flat in m from
+# 32 to 512, see m_budget).
+device: cpu
+var: 0.5
+signals: [uniform, twobump, lowrank, mp]
+ns: [64, 128, 256, 512]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+t_max: 30
+alpha: 0.7
+n_samples: 128
+taus: [1.0, 1.1, 1.25, 1.5]
